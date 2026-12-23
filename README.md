@@ -1,6 +1,18 @@
 # Jaeuk Moon
 
-LLM post-training · time-series forecasting · world models for robotics
+Staff Engineer at Samsung Research, working on LLM post-training, on-device health LLMs, and vision-language-action and world models for robotics. Ph.D. in Electrical and Computer Engineering, Korea University.
+
+[Homepage](https://jaeukmoon.github.io/) · [LinkedIn](https://www.linkedin.com/in/jaeuk-moon-0128b9249) · [Google Scholar](https://scholar.google.com/citations?user=rcvn-mQAAAAJ&hl=en)
+
+## Experience
+
+- **Staff Engineer, Samsung Research** (Sep 2025 – present)<br>LLM post-training (SFT, RLHF), an on-device LLM for wearable health data, and VLA and world models for robotics
+- **Ph.D. Researcher and Lab Manager, Korea University MILAB** (Mar 2019 – Aug 2025)<br>Time-series forecasting under scarce data, applied to influenza, COVID-19 and energy: 18 international journal papers (8 as first author) and 11 patent filings (10 registered)
+
+## Education
+
+- **Ph.D. in Electrical and Computer Engineering**, Korea University (2019 – 2025)<br>Dissertation: an LLM-based forecasting scheme for influenza-like illness
+- **B.E. in Electrical Engineering**, Korea University (2015 – 2019)
 
 ## Sites
 
