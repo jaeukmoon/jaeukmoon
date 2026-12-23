@@ -1,18 +1,21 @@
 # Jaeuk Moon
 
-Staff Engineer at Samsung Research, working on LLM post-training, on-device health LLMs, and vision-language-action and world models for robotics. Ph.D. in Electrical and Computer Engineering, Korea University.
+Staff Engineer at Samsung Research · Ph.D. in Electrical and Computer Engineering, Korea University
 
-[Homepage](https://jaeukmoon.github.io/) · [LinkedIn](https://www.linkedin.com/in/jaeuk-moon-0128b9249) · [Google Scholar](https://scholar.google.com/citations?user=rcvn-mQAAAAJ&hl=en)
+[Homepage](https://jaeukmoon.github.io/) · [Resume](https://jaeukmoon.github.io/assets/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jaeuk-moon-0128b9249) · [Google Scholar](https://scholar.google.com/citations?user=rcvn-mQAAAAJ&hl=en)
 
-## Experience
+## Samsung Research (Sep 2025 – present)
 
-- **Staff Engineer, Samsung Research** (Sep 2025 – present)<br>LLM post-training (SFT, RLHF), an on-device LLM for wearable health data, and VLA and world models for robotics
-- **Ph.D. Researcher and Lab Manager, Korea University MILAB** (Mar 2019 – Aug 2025)<br>Time-series forecasting under scarce data, applied to influenza, COVID-19 and energy: 18 international journal papers (8 as first author) and 11 patent filings (10 registered)
+- **Robot learning:** world action models (WAM) for manipulation, including a real-robot ball-catching demo, an agent–WAM system that learns from its own experience, and a joint project with Sungkyunkwan University
+- **Health AI:** wearable sensor models for hypertension and depression, and a glucose (CGM) model that beat GlucoFM's published PR-AUC with 30.9% of its CGM pretraining data
+- **LLM post-training:** SFT and RLHF for Samsung Gauss
 
-## Education
+## Graduate research, Korea University (Mar 2019 – Aug 2025)
 
-- **Ph.D. in Electrical and Computer Engineering**, Korea University (2019 – 2025)<br>Dissertation: an LLM-based forecasting scheme for influenza-like illness
-- **B.E. in Electrical Engineering**, Korea University (2015 – 2019)
+- **Epidemic forecasting:** meta-learning for regions with little data (up to 30% better than baselines), and an LLM that forecasts influenza from time series and text reports and explains its predictions
+- **Energy forecasting:** GAN-based data augmentation for electricity demand, and explainable models for factory energy use
+- **Applied LLMs:** a Korean term-extraction model built with an industry partner, from dataset to delivery
+- **Output:** 18 SCIE papers (8 as first author) and 11 patent filings (10 granted)
 
 ## Sites
 
